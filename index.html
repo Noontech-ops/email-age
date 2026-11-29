@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email Age — What Decade Does Your Email Read Like?</title>
+  <meta name="description" content="Paste an email and discover what decade it reads like. Analyzes 40+ style signals from greetings to sign-offs.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📧</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Email Age</h1>
+      <p class="subtitle">Paste an email. Find out what decade it reads like.</p>
+    </header>
+
+    <div class="input-area">
+      <textarea id="email-input" placeholder="Paste an email here...&#10;&#10;Tip: Include the greeting, body, sign-off, and signature for the best analysis." spellcheck="false"></textarea>
+      <div class="controls">
+        <button id="analyze-btn" class="btn-primary" disabled>Analyze</button>
+        <button id="clear-btn" class="btn-secondary">Clear</button>
+        <div class="examples">
+          <span class="examples-label">Try:</span>
+          <div id="examples"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="results">
+      <div class="verdict">
+        <div class="verdict-year"></div>
+        <div class="verdict-decade"></div>
+        <div class="verdict-confidence"></div>
+        <div class="verdict-description"></div>
+      </div>
+
+      <div class="time-traveler"></div>
+
+      <div class="timeline">
+        <div class="timeline-title">Timeline</div>
+        <div class="timeline-bar-wrap">
+          <div class="timeline-bar"></div>
+          <div class="timeline-marker" data-year=""></div>
+        </div>
+        <div class="timeline-labels">
+          <span class="timeline-label">1990s</span>
+          <span class="timeline-label">2000s</span>
+          <span class="timeline-label">2010s</span>
+          <span class="timeline-label">2020s</span>
+          <span class="timeline-label">2030s</span>
+        </div>
+      </div>
+
+      <div class="scores">
+        <div class="scores-title">Decade Scores</div>
+        <div id="score-bars"></div>
+      </div>
+
+      <div class="signals">
+        <div class="signals-header">
+          <div class="signals-title">Detected Signals</div>
+          <div class="signals-count"></div>
+        </div>
+        <div id="signal-list"></div>
+      </div>
+    </div>
+
+    <footer>
+      <a href="https://github.com/Noontech-ops/email-age">Source</a> · No data leaves your browser
+    </footer>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
