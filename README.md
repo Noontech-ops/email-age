@@ -44,6 +44,10 @@ npx serve .
 node test.js
 ```
 
+## Live
+
+[Try it here](https://noontech-ops.github.io/email-age/)
+
 ## License
 
 MIT
